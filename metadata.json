@@ -1,0 +1,5 @@
+{
+  "name": "Galaxy Portfolio",
+  "description": "A pixel-perfect space-themed portfolio with interactive Earth rotation and GSAP animations.",
+  "requestFramePermissions": []
+}
